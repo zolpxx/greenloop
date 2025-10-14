@@ -1,0 +1,100 @@
+body {
+    font-family: verdana;
+    background: url(img/sincerely-media-K5OLjMlPe4U-unsplash.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.login {
+  backdrop-filter: blur(20px);
+  background-color: rgba(0, 0, 0, 0.363);
+  width: 500px;
+  margin: 0 auto;
+  padding: 30px;
+  border-radius: 20px;
+  margin-top: 120px;
+}
+
+img {
+    max-width: 400px;
+    display: flex;
+    margin: 0 auto;
+    margin-bottom: 50px;
+}
+
+.input-box {
+  position: relative;
+  margin-bottom: 20px;
+  width: 450px;
+  margin: 10px;
+  margin-bottom: 20px;
+  border:  solid 2px #000000;
+  border-radius: 8px;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 12px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  font-size: 16px;
+}
+
+.input-box label {
+  position: absolute;
+  top: 50%;
+  left: 10px;
+  transform: translateY(-50%);
+  color: #777;
+  font-size: 16px;
+  pointer-events: none;
+  transition: 0.3s;
+}
+
+.input-box input:focus ~ label,
+.input-box input:valid ~ label {
+  top: -8px;
+  left: 8px;
+  font-size: 12px;
+  color: rgb(12, 139, 0);
+  background: #ffffff00;
+  padding: 0 4px;
+}
+
+.caixa {
+    accent-color: rgb(12, 139, 0);
+}
+
+.check {
+    margin-left: 10px;
+}
+
+.but {
+    margin-top: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+button {
+  width: 300px;
+  height: 50px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 10px;
+  background-color: rgb(12, 139, 0);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: rgb(7, 87, 0);
+  transform: scale(1.05);  
+}
+
+.fcaixa{
+  color: rgb(255, 255, 255);
+}

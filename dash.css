@@ -1,0 +1,180 @@
+
+body {
+    font-family: verdana;
+    border: none;
+    background: url(img/sincerely-media-K5OLjMlPe4U-unsplash.jpg);
+    background-size: cover;
+    color: aliceblue;
+}
+
+.menu {
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    place-items: center;
+    margin-top: 100px;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+
+
+.title {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 40px;
+    margin-top: 50px;
+    color: aliceblue;
+}
+
+
+:root {
+  --altura-barra: 14px;
+  --raio-barra: 10px;
+  --cor-fundo-barra: #e9eef3;
+  --cor-preenchimento: linear-gradient(90deg, #4fb3ff, #2b82e6);
+}
+
+
+.barra-progresso {
+  margin: 0 auto;
+  margin-top: 60px;
+  background: var(--cor-fundo-barra);
+  border-radius: var(--raio-barra);
+  height: var(--altura-barra);
+  overflow: hidden;
+  width: 100%; 
+  max-width: 400px;
+}
+
+
+.barra-progresso .preenchimento {
+  background: var(--cor-preenchimento);
+  height: 100%;
+  width: 88%; 
+  border-radius: var(--raio-barra);
+  transition: width 0.4s ease;
+}
+
+p {
+    text-align: center;
+}
+
+.td{
+    font-size: 20px;
+    margin-top: 100px;
+}
+
+.ab {
+    margin-top: 80px;
+}
+
+.aa {
+    margin-top: 100px;
+}
+
+button {
+  text-transform: uppercase;
+  font-weight: 650;
+  width: 300px;
+  height: 50px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 10px;
+  background-color: rgb(255, 255, 255);
+  color: rgb(0, 107, 14);
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: rgb(228, 228, 228);
+  transform: scale(1.05);  
+}
+
+.panel {
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+    margin-left: 470px;
+}
+
+.hpan {
+    background-color: rgb(12, 139, 0);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    width: 100%;
+    margin-top: -20px;
+}
+
+.fpan {
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.363);
+    border-radius: 10px;
+    margin-top: 30px;
+    height: 645px;
+    width: 50%;
+    margin-top: 30px;
+}
+
+h2 {
+    text-transform: uppercase;
+    text-align: center;
+    padding: 20px;
+}
+
+.reg {
+    position: absolute;
+    margin-top: 330px;
+    margin-left: 320px;
+}
+
+.cred {
+    margin: 40px;
+    margin-top: 50px;
+}
+
+.credit {
+    position: absolute;
+    margin-left: 550px;
+    margin-top: -40px;
+}
+
+.credito {
+    position: absolute;
+    margin-left: 550px;
+    margin-top: -40px;
+}
+
+.creditoo {
+    position: absolute;
+    margin-left: 550px;
+    margin-top: -38px;
+}
+
+table {
+    border-radius: 10px;
+    margin: 0 auto;
+    background-color: rgba(255, 255, 255, 0.281);
+    color: black;
+    width: 900px;
+    height: 530px;
+}
+
+td {
+    border: 1px solid rgb(0, 0, 0);
+    padding: 5px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.tp {
+    text-transform: uppercase;
+    margin-top: 100px;
+    margin-left: 170px;
+}
+
+.last {
+    font-size: 20px;
+    margin-top: 100px;
+    margin-left: 250px;
+}
